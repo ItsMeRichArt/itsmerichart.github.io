@@ -18,7 +18,9 @@ Run `python3 -m http.server 8000` in this directory, then open `http://localhost
 
 ## Content updates
 
-The Kurius Chocolate companion iOS app is mentioned without a store link while it is under App Store review. When the listing is public, update the Kurius project links in `index.html` and the corresponding translations in `app.js`.
+Kurius Chocolate links to its website and its App Store listing. The listing is currently available in the Ecuador storefront.
+
+Client work is described without client names; keep it that way when adding entries.
 
 To refresh the public repository snapshot while authenticated to GitHub CLI as `ItsMeRichArt`:
 
